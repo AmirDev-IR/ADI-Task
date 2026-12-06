@@ -1,0 +1,94 @@
+.main2-box {
+  width: 95px;
+  height: 70px;
+  background-color: #131027a3;
+  text-align: end;
+  border-radius: 15px;
+  border: 0.5px solid rgba(255, 255, 255, 0.193);
+  padding: 10px;
+  margin-top: 25px;
+}
+.main2 {
+  background:
+    radial-gradient(circle at 6% 10%, rgba(30, 30, 89, 0.494), transparent 15%),
+    linear-gradient(135deg, #1f0434, #0d123cc7, #111847a2);
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: end;
+  border-radius: 15px;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+#main2-p-title {
+  color: #b181f8a0;
+  font-family: vazir;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#main2-h4-title {
+  font-size: 25px;
+  word-spacing: 2px;
+}
+
+.main2-boxAll {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.main2-box-p {
+  font-size: 18px;
+  font-weight: 600;
+  position: relative;
+  right: 5px;
+  top: 5px;
+  transform: scaleY(1.2);
+  display: inline-block;
+  font-weight: 600;
+}
+
+.main2-box-h3 {
+  font-size: 12px;
+  position: relative;
+  top: 5px;
+}
+
+@media (max-width: 768px) {
+  .main2 {
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    height: 150px;
+  }
+  #main2-p-title {
+    font-size: 13px;
+    position: relative;
+    bottom: 0px;
+  }
+  #main2-h4-title {
+    font-size: 18px;
+    word-spacing: 1px;
+    position: relative;
+    bottom: 0px;
+  }
+  .main2-boxAll {
+    gap: 10px;
+  }
+  .main2-box-p {
+    font-size: 18px;
+  }
+  .main2-box {
+    width: 65px;
+    height: 65px;
+    position: relative;
+    bottom: 0px;
+  }
+  .main2-box-h3{
+    font-size: 9px;
+  }
+}

@@ -1,0 +1,30 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: vazir;
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(0, 255, 170, 0.12),
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at 85% 80%,
+      rgba(80, 80, 255, 0.15),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #080b14,
+      #111827,
+      #0b1120
+    );
+
+  color: #ffffff;
+}
